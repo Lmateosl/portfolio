@@ -33,7 +33,14 @@ export const experienceData = [
       'Operational workflows supporting sales and inventory teams',
       'API integrations for synchronization across business systems',
     ],
-    technologies: ['React', 'JavaScript', 'REST APIs', 'Data-Driven UI'],
+    technologies: [
+      'Angular',
+      'JavaScript',
+      'NgRx',
+      'REST APIs',
+      'Data-Driven UI',
+      'Nginx',
+    ],
     impact:
       'Improved operational clarity and usability across data-intensive workflows for inventory and sales teams.',
     note: 'Code is private due to confidentiality.',
